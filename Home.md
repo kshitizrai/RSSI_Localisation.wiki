@@ -10,8 +10,6 @@ $ git clone https://github.com/kshitizrai/RSSI_Localisation_M3_Average.git
 
 1. Processing IDE
 
-End with an example of getting some data out of the system or using it for a little demo
-
 ## Running on your local system
 
 1. After Installing Processing, connect the coordinator to your system, to receive the data. 
@@ -22,6 +20,9 @@ End with an example of getting some data out of the system or using it for a lit
 6. Update the tag.csv file with the MAC_Address of tag's you want to tag. 
 7. Open the files in processing and change the COM_PORT variable in your machine.
 8. Press the play button. 
+
+###Examples:- 
+Check anchor.csv and tag.csv to understand how the data need's to be entered in the files. 
 
 ### And coding style tests
 
