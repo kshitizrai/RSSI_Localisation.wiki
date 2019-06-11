@@ -21,15 +21,19 @@ $ git clone https://github.com/kshitizrai/RSSI_Localisation_M3_Average.git
 7. Open the files in processing and change the COM_PORT variable in your machine.
 8. Press the play button. 
 
-###Examples:- 
+### Examples:- 
 Check anchor.csv and tag.csv to understand how the data need's to be entered in the files. 
 
-### And coding style tests
+### Implementation Algorithm 
+The code takes average of five values received from each anchor to reduce the fluctuations, after getting the RSSI values the distance from the corresponding anchor node is calculated based on following formula:
 
+                           r = 10^((A - Preceived)/10*n);    Done in anchor_received file
 
+When the r value of at least three anchor nodes is known the corresponding target node co-ordinates are calculated using the intersection of three circle formula:
+
+Link for formula :- ![](https://i.stack.imgur.com/wMacb.jpg)
 
 ## Authors
-
 * **Kshitiz Rai** - 
 
 See also the list of [contributors] who participated in this project.
